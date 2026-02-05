@@ -1,0 +1,106 @@
+# ==============================================
+#        .gitignore - HTML + CSS + PHP
+# ==============================================
+
+# ==============================================
+# Arquivos e pastas gerados automaticamente
+# ==============================================
+*.log
+error_log
+access_log
+php_errors.log
+*.bak
+*.backup
+*.tmp
+*.temp
+*~
+*.swp
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ==============================================
+# Arquivos de ambiente e configuração sensível
+# ==============================================
+.env
+.env.local
+.env.*.local
+config/database.php
+config/db.php
+config/config.php
+settings.php
+*.ini               # arquivos de configuração com senhas
+.htaccess           # se contiver informações sensíveis
+
+# ==============================================
+# Banco de dados e backups (NUNCA versionar!)
+# ==============================================
+*.sql
+*.sql.gz
+*.sql.zip
+/db/
+/database/
+/sql/
+/backup/
+/dump/
+/data/
+/mysql/data/
+/mariadb/data/
+
+# ==============================================
+# Cache e arquivos temporários do PHP/Servidor
+# ==============================================
+/cache/
+/tmp/
+/temp/
+/xampp/logs/
+/xampp/apache/logs/
+/xampp/php/logs/
+/phpmyadmin/config.inc.php
+
+# ==============================================
+# Arquivos do sistema operacional
+# ==============================================
+.DS_Store               # macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==============================================
+# Editores e IDEs comuns
+# ==============================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# JetBrains / PhpStorm / IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Outros editores
+*.swo
+*.swn
+
+# ==============================================
+# Arquivos de desenvolvimento extras (opcionais)
+# ==============================================
+# Se você usa SCSS e compila para CSS:
+*.css.map
+/.sass-cache/
+
+# Se eventualmente usar Composer (descomente se NÃO usar):
+# /vendor/
+# composer.lock
+
+# Se usar alguma ferramenta de minificação/otimização:
+*.min.*
